@@ -8,7 +8,7 @@ This dashboard provides a comprehensive analysis of campus recruitment data, foc
 ## 🛠 Tools Used
 - Microsoft Power BI (Dashboard creation & visualization)  
 - Excel (Data cleaning & preprocessing)  
-- Python (Pandas & NumPy) *(if used)*  
+- Python (Pandas & NumPy)   
 
 ---
 
